@@ -1,0 +1,74 @@
+# Build outputs
+*.exe
+*.obj
+*.o
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+*.vcxproj.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.slnx
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Config files (user-specific)
+config.json
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+nul
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Build directories
+x64/
+Release/
+Debug/
+packages/
+WebView2Data/
+
+# NuGet
+packages.config
+packages/
+
+# Claude
+.claude/
