@@ -1,9 +1,6 @@
 # Build outputs
-*.exe
 *.obj
 *.o
-*.dll
-*.lib
 *.exp
 *.pdb
 *.ilk
@@ -32,21 +29,11 @@
 # Compiled Dynamic libraries
 *.so
 *.dylib
-*.dll
 
 # Compiled Static libraries
 *.lai
 *.la
 *.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Config files (user-specific)
-config.json
 
 # Temporary files
 *.tmp
@@ -59,7 +46,7 @@ nul
 Thumbs.db
 Desktop.ini
 
-# Build directories
+# Build directories (except release-build)
 x64/
 Release/
 Debug/
@@ -72,3 +59,12 @@ packages/
 
 # Claude
 .claude/
+
+# Config files (user-specific)
+config.json
+
+# Keep release builds
+!release-build/
+!release-build/*.exe
+!release-build/*.dll
+!release-build/*.txt
